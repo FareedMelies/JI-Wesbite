@@ -278,6 +278,11 @@
 .pf-back:hover{color:var(--red)}
 .pf{display:grid;gap:36px;grid-template-columns:1fr;align-items:start}
 @media(min-width:900px){.pf{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px}.pf-media{position:sticky;top:96px}}
+.vwrap{position:relative;max-width:420px}
+.vplay{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;border:0;background:var(--red);cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.35);transition:transform .15s}
+.vplay:hover{transform:scale(1.06)}
+.vplay::after{content:"";position:absolute;left:31px;top:23px;border-left:22px solid #F5F0E8;border-top:15px solid transparent;border-bottom:15px solid transparent}
+.vwrap.playing .vplay{display:none}
 .pf-media video{display:block;width:100%;max-width:420px;aspect-ratio:9/16;object-fit:cover;background:#111}
 .pf-media .cap{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:12px 0 0}
 .pf-tag{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 14px}

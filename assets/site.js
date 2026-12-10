@@ -62,6 +62,18 @@
     if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 
+  document.addEventListener("click", function(e){
+    var b = e.target.closest && e.target.closest(".vplay");
+    if (!b) return;
+    var v = b.parentNode.querySelector("video"); if (v) v.play();
+  });
+  ["play","pause","ended"].forEach(function(ev){
+    document.addEventListener(ev, function(e){
+      if (e.target.tagName !== "VIDEO" || !e.target.parentNode.classList.contains("vwrap")) return;
+      e.target.parentNode.classList.toggle("playing", ev === "play");
+    }, true);
+  });
+
   var btn = document.getElementById("menuBtn"), menu = document.getElementById("menu");
   function setMenu(open){
     menu.hidden = !open;
