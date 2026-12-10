@@ -50,6 +50,8 @@ PAGES = [
    "Sponsor a child in Pakistan for $49 a month and hear how they are doing.", False),
   ("initiative-four-hoorain", "initiative-004/hoorain", "Hoorain | Jasmine Initiative",
    "Meet Hoorain, age 9, and sponsor her care for $49 a month.", False),
+  ("initiative-four-shabbir", "initiative-004/shabbir", "Shabbir | Jasmine Initiative",
+   "Meet Shabbir, age 11, and sponsor his care for $49 a month.", False),
   ("about", "about", "About | Jasmine Initiative",
    "Jasmine Initiative funds humanitarian projects and shows every step on camera, from the first dollar to the finished work.", False),
   ("donate", "donate", "Donate | Jasmine Initiative",
@@ -57,9 +59,9 @@ PAGES = [
   ("contact", "contact", "Contact | Jasmine Initiative",
    "Questions, press, partnerships, or a note about a gift. Contact Jasmine Initiative.", False),
 ]
-HIDDEN = ("initiative-four", "initiative-four-hoorain")  # live by link only: no nav, no home card, noindex, not in sitemap
+HIDDEN = ("initiative-four", "initiative-four-hoorain", "initiative-four-shabbir")  # live by link only: no nav, no home card, noindex, not in sitemap
 HREF = {"home": "", "initiative-one": "initiative-001/", "initiative-two": "initiative-002/",
-        "initiative-three": "initiative-003/", "initiative-four": "initiative-004/", "initiative-four-hoorain": "initiative-004/hoorain/", "about": "about/", "donate": "donate/", "contact": "contact/"}
+        "initiative-three": "initiative-003/", "initiative-four": "initiative-004/", "initiative-four-hoorain": "initiative-004/hoorain/", "initiative-four-shabbir": "initiative-004/shabbir/", "about": "about/", "donate": "donate/", "contact": "contact/"}
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%230A0A0A'/%3E"
            "%3Cg fill='%23E02020'%3E%3Cellipse cx='20' cy='10' rx='4' ry='8'/%3E%3Cellipse cx='20' cy='10' rx='4' ry='8' transform='rotate(45 20 20)'/%3E"
            "%3Cellipse cx='20' cy='10' rx='4' ry='8' transform='rotate(90 20 20)'/%3E%3Cellipse cx='20' cy='10' rx='4' ry='8' transform='rotate(135 20 20)'/%3E"
@@ -72,7 +74,7 @@ def fix_links(html, prefix, current=None, absolute=False):
         key = m.group(1)
         base = "/" if absolute else (prefix or "./")
         return 'href="%s"' % (base + HREF[key] if absolute else (prefix + HREF[key] or "./"))
-    html = re.sub(r'href="#(home|initiative-one|initiative-two|initiative-three|initiative-four|initiative-four-hoorain|about|donate|contact)"', sub, html)
+    html = re.sub(r'href="#(home|initiative-one|initiative-two|initiative-three|initiative-four|initiative-four-hoorain|initiative-four-shabbir|about|donate|contact)"', sub, html)
     if current:
         target = ("/" if absolute else (prefix or "./")) if current == "home" else None
         want = (prefix + HREF[current]) or "./"

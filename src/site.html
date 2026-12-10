@@ -187,15 +187,23 @@
   .foot .copyright{margin-top:22px}
 
   /* ---- Initiative 004: Orphan Sponsorship ---- */
-  .sp-hero{display:grid;gap:32px;align-items:center}
-  @media(min-width:960px){.sp-hero{grid-template-columns:1.05fr 1fr;gap:56px}}
-  .sp-hero .h1{margin-bottom:16px;font-size:clamp(2.6rem,5.2vw,4.4rem);line-height:1.02}
+  .sp-hero{display:grid;gap:36px;align-items:center}
+  @media(min-width:980px){.sp-hero{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px}}
+  .sp-hero .h1{margin-bottom:16px;font-size:clamp(2.6rem,4.6vw,4.2rem);line-height:1.02}
   .sp-hero .eyebrow{margin-bottom:14px}
-  @media(min-width:960px){.sp-hero-sec{padding-top:56px;padding-bottom:56px}}
-  .sp-hero .lede{margin-bottom:22px}
-  .sp-strip{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-family:var(--mono);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 26px}
-  .sp-strip b{font-family:var(--display);font-weight:400;font-size:1.7rem;letter-spacing:.04em;color:var(--fg);margin-right:-6px}
-  .sp-strip i{width:4px;height:4px;border-radius:50%;background:var(--red);display:block}
+  .sp-hero .lede{margin-bottom:20px}
+  @media(min-width:980px){.sp-hero-sec{padding-top:56px;padding-bottom:56px}}
+  .sp-pointer{font-family:var(--mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0}
+  .sp-pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;scroll-margin-top:90px}
+  .sp-pick .kid-ph{aspect-ratio:4/5}
+  .sp-pick .kid-b h3{font-size:1.7rem}
+  .kid{min-width:0}
+  .kid-cta dbox-widget{max-width:100%}
+  .sp-done{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+  .sp-done .kid{flex-direction:row;min-height:170px}
+  .sp-done .kid-ph{aspect-ratio:auto;width:36%;flex:none}
+  .sp-done .rib{left:36%;top:14px}
+  .sp-done .kid-b{justify-content:center;gap:4px}
   .kid-cta{height:46px;margin-top:auto;position:relative}
   .kid-cta dbox-widget{display:block;height:46px;max-height:46px}
   .kids{align-items:stretch}
@@ -565,33 +573,31 @@
       <div class="sp-hero-txt">
         <p class="eyebrow">Initiative 004 &middot; Orphan Sponsorship</p>
         <h1 class="h1">Sponsor a child. Watch them <em>grow.</em></h1>
-        <p class="lede">For less than a cup of coffee a day, you can sponsor a child in Pakistan. Your sponsorship covers their food, education, housing and everyday needs, and you hear how they are doing.</p>
-        <p class="sp-strip"><b>$49</b> a month<i></i>$1.61 a day<i></i>or <b>$588</b> a year</p>
-        <div class="sp-hero-cta">
-          <a class="btn" href="./" data-scroll="meet">Meet the children &darr;</a>
-        </div>
+        <p class="lede">For less than a cup of coffee a day, you can sponsor a child in Pakistan. Your $49 a month covers their food, education, housing and everyday needs, and you hear how they are doing.</p>
+        <p class="sp-pointer">Two children are waiting for a sponsor. Choose one.</p>
       </div>
-      <div class="sp-hero-vid"><div class="vid" role="img" aria-label="Video placeholder: the Orphan Sponsorship program"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4" ry="8"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(135 20 20)"/></g></svg><span class="play"></span><span class="mono">Program video goes here</span></div></div>
+      <div class="sp-pick" id="meet">
+        <article class="kid"><div class="kid-ph"><img src="img/kid-c01-shabbir.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Shabbir"></div><div class="kid-b"><h3>Shabbir</h3><p class="mono">Age 11</p><a class="btn kid-btn custom-dbox-popup" href="https://donorbox.org/orphan-sponsorship-986801-2">Sponsor Shabbir &rarr;</a><script>window.DonorBox={widgetLinkClassName:"custom-dbox-popup"};</script><script defer src="https://donorbox.org/install-popup-button.js"></script></div></article>
+        <article class="kid"><div class="kid-ph"><img src="img/kid-c05-hoorain.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Hoorain"></div><div class="kid-b"><h3>Hoorain</h3><p class="mono">Age 9</p><a class="btn kid-btn" href="#initiative-four-hoorain" data-nav>Sponsor Hoorain &rarr;</a></div></article>
+      </div>
     </div>
   </section>
-  <section class="sec" id="meet">
+  <section class="sec">
     <div class="wrap">
-      <p class="eyebrow">Jasmine&rsquo;s Petals</p>
       <div class="petals-head">
-        <h2 class="h2" style="margin:0">Meet the <em>children.</em></h2>
-        <p class="petals-count"><b>3 of 5</b> sponsored!</p>
+        <h2 class="h2" style="margin:0">Already <em>sponsored.</em></h2>
+        <p class="petals-count"><b>3 of 5</b> children have a sponsor</p>
       </div>
-      <div class="kids">
-          <article class="kid"><div class="kid-ph"><img src="img/kid-c01-shabbir.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Shabbir"></div><div class="kid-b"><h3>Shabbir</h3><p class="mono">Age 11</p><div class="kid-cta"><script type="module" src="https://donorbox.org/widgets.js" async></script><dbox-widget campaign="orphan-sponsorship-986801-2" type="popup" button-label="Sponsor Shabbir" button-type="regular" button-color="#e02020" button-size="medium" regular-position="left" show-icon=""></dbox-widget></div></div></article>
-          <article class="kid"><div class="kid-ph"><img src="img/kid-c05-hoorain.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Hoorain"></div><div class="kid-b"><h3>Hoorain</h3><p class="mono">Age 9</p><a class="btn kid-btn" href="#initiative-four-hoorain" data-nav>Sponsor Hoorain &rarr;</a></div></article>
-          <article class="kid is-sp"><span class="rib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 2.7 4.5 6.4 4.5c2 0 3.7 1 5.6 3 1.9-2 3.6-3 5.6-3 3.700 0 5.500 3.800 4 7.300C19.500 16.400 12 21 12 21z"/></svg>Sponsored!</span><div class="kid-ph"><img src="img/kid-c02-abubakar.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Abu Bakar"></div><div class="kid-b"><h3>Abu Bakar<svg class="nf" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(0 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(135 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(180 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(225 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(270 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(315 20 20)"/></g><circle cx="20" cy="20" r="5.5" fill="#FBF8F2"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg></h3><p class="mono">Age 12</p></div></article>
-          <article class="kid is-sp"><span class="rib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 2.7 4.5 6.4 4.5c2 0 3.7 1 5.6 3 1.9-2 3.6-3 5.6-3 3.700 0 5.500 3.800 4 7.300C19.500 16.400 12 21 12 21z"/></svg>Sponsored!</span><div class="kid-ph"><img src="img/kid-c03-safa.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Safa"></div><div class="kid-b"><h3>Safa<svg class="nf" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(0 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(135 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(180 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(225 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(270 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(315 20 20)"/></g><circle cx="20" cy="20" r="5.5" fill="#FBF8F2"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg></h3><p class="mono">Age 7</p></div></article>
-          <article class="kid is-sp"><span class="rib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 2.7 4.5 6.4 4.5c2 0 3.7 1 5.6 3 1.9-2 3.6-3 5.6-3 3.700 0 5.500 3.800 4 7.300C19.500 16.400 12 21 12 21z"/></svg>Sponsored!</span><div class="kid-ph"><img src="img/kid-c04-marwa.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Marwa"></div><div class="kid-b"><h3>Marwa<svg class="nf" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(0 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(135 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(180 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(225 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(270 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(315 20 20)"/></g><circle cx="20" cy="20" r="5.5" fill="#FBF8F2"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg></h3><p class="mono">Age 10</p></div></article>
+      <div class="sp-done">
+                <article class="kid is-sp"><span class="rib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 2.7 4.5 6.4 4.5c2 0 3.7 1 5.6 3 1.9-2 3.6-3 5.6-3 3.700 0 5.500 3.800 4 7.300C19.500 16.400 12 21 12 21z"/></svg>Sponsored!</span><div class="kid-ph"><img src="img/kid-c02-abubakar.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Abu Bakar"></div><div class="kid-b"><h3>Abu Bakar<svg class="nf" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(0 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(135 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(180 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(225 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(270 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(315 20 20)"/></g><circle cx="20" cy="20" r="5.5" fill="#FBF8F2"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg></h3><p class="mono">Age 12</p></div></article>
+        <article class="kid is-sp"><span class="rib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 2.7 4.5 6.4 4.5c2 0 3.7 1 5.6 3 1.9-2 3.6-3 5.6-3 3.700 0 5.500 3.800 4 7.300C19.500 16.400 12 21 12 21z"/></svg>Sponsored!</span><div class="kid-ph"><img src="img/kid-c03-safa.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Safa"></div><div class="kid-b"><h3>Safa<svg class="nf" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(0 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(135 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(180 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(225 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(270 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(315 20 20)"/></g><circle cx="20" cy="20" r="5.5" fill="#FBF8F2"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg></h3><p class="mono">Age 7</p></div></article>
+        <article class="kid is-sp"><span class="rib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 2.7 4.5 6.4 4.5c2 0 3.7 1 5.6 3 1.9-2 3.6-3 5.6-3 3.700 0 5.500 3.800 4 7.300C19.500 16.400 12 21 12 21z"/></svg>Sponsored!</span><div class="kid-ph"><img src="img/kid-c04-marwa.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Marwa"></div><div class="kid-b"><h3>Marwa<svg class="nf" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(0 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(135 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(180 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(225 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(270 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(315 20 20)"/></g><circle cx="20" cy="20" r="5.5" fill="#FBF8F2"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg></h3><p class="mono">Age 10</p></div></article>
       </div>
       <div class="fund-box" id="fund">
         <p><strong>Want to give a different amount?</strong> Your gift to the fund helps care for every child in the program.</p>
         <a class="btn ghost" href="#donate" data-nav>Give to the fund &rarr;</a>
       </div>
+
     </div>
   </section>
 
@@ -620,11 +626,6 @@
       <p class="eyebrow">The home</p>
       <h2 class="h2">A place full of <em>care.</em></h2>
       <p class="copy">The children live together in a home run by people who are kind, dedicated and deeply committed to them. I have met them in person, I have a direct line to them, and I am proud to stand beside them.</p>
-      <div class="sp-vet">
-        <figure class="shot" style="margin:0"><div class="ph"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4" ry="8"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(135 20 20)"/></g></svg><span>Photo needed<br>With the children</span></div></figure>
-        <figure class="shot" style="margin:0"><div class="ph"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4" ry="8"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(135 20 20)"/></g></svg><span>Photo needed<br>The home</span></div></figure>
-        <figure class="shot" style="margin:0"><div class="ph"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4" ry="8"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(135 20 20)"/></g></svg><span>Photo needed<br>Where the children sleep</span></div></figure>
-      </div>
     </div>
   </section>
 
@@ -667,7 +668,7 @@
   <section class="sec">
     <div class="wrap">
       <h2 class="h2">Sponsor today, and help write a child&rsquo;s next <em>chapter.</em></h2>
-      <div class="cta"><a class="btn" href="./" data-scroll="meet">Meet your child &rarr;</a></div>
+      <div class="cta"><a class="btn" href="./" data-scroll="meet">Choose a child &rarr;</a></div>
     </div>
   </section>
 </main>
@@ -718,7 +719,53 @@
       <p class="eyebrow">Jasmine&rsquo;s Petals</p>
       <h2 class="h2">Another child is <em>waiting.</em></h2>
       <div class="more">
-        <a href="#"><img src="img/kid-c01-shabbir.jpg" alt="Portrait of Shabbir"><span><h3>Shabbir</h3><p>Sponsor Shabbir &rarr;</p></span></a>
+        <a href="#initiative-four-shabbir" data-nav><img src="img/kid-c01-shabbir.jpg" alt="Portrait of Shabbir"><span><h3>Shabbir</h3><p>Sponsor Shabbir &rarr;</p></span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- INITIATIVE 004: SHABBIR -->
+<main id="view-initiative-four-shabbir" data-view="initiative-four-shabbir" hidden>
+  <section class="sec" style="border-top:0">
+    <div class="wrap">
+      <a class="pf-back" href="#initiative-four" data-nav>&larr; All children</a>
+      <div class="pf">
+        <div class="pf-media">
+          <img src="img/kid-c01-shabbir.jpg" width="800" height="1000" alt="Portrait of Shabbir" style="display:block;width:100%;height:auto">
+        </div>
+        <div>
+          <p class="pf-tag"><i></i>Waiting for a sponsor</p>
+          <h1>Shabbir</h1>
+          <p class="age">Age 11</p>
+          <div class="pf-form" id="sponsor">
+            <p class="eyebrow" style="margin-bottom:6px">Sponsor Shabbir</p>
+            <p style="margin:0;font-size:1rem">Your sponsorship covers his meals, education, home and everyday needs, and you hear how he is doing. Choose monthly or yearly below.</p>
+            <script type="module" src="https://donorbox.org/widgets.js" async></script>
+            <dbox-widget campaign="orphan-sponsorship-986801-2" type="donation_form" enable-auto-scroll="true"></dbox-widget>
+            <p class="pf-note">Jasmine Initiative Inc is a 501(c)(3) public charity (EIN 41-4656473). Receipts and your donor portal come from Donorbox.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap">
+      <p class="eyebrow">What you receive</p>
+      <h2 class="h2">You stay <em>connected.</em></h2>
+      <ul class="covers">
+        <li><i class="ck" aria-hidden="true"></i><span><strong>His profile, within 30 days</strong>A photo and a short introduction</span></li>
+        <li><i class="ck" aria-hidden="true"></i><span><strong>Photos and a note every quarter</strong>How Shabbir and the other children are doing</span></li>
+        <li><i class="ck" aria-hidden="true"></i><span><strong>His report card every year</strong>Shared with you</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="sec pf-pad">
+    <div class="wrap">
+      <p class="eyebrow">Jasmine&rsquo;s Petals</p>
+      <h2 class="h2">Another child is <em>waiting.</em></h2>
+      <div class="more">
+        <a href="#initiative-four-hoorain" data-nav><img src="img/kid-c05-hoorain.jpg" alt="Portrait of Hoorain"><span><h3>Hoorain</h3><p>Sponsor Hoorain &rarr;</p></span></a>
       </div>
     </div>
   </section>
@@ -937,7 +984,7 @@
     if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 
-  var VIEWS = ["home","initiative-one","initiative-two","initiative-three","initiative-four","initiative-four-hoorain","about","donate","contact"];
+  var VIEWS = ["home","initiative-one","initiative-two","initiative-three","initiative-four","initiative-four-hoorain","initiative-four-shabbir","about","donate","contact"];
   var DARK = ["initiative-one","initiative-two","initiative-three"];
   var btn = document.getElementById("menuBtn"), menu = document.getElementById("menu");
 
