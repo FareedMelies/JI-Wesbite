@@ -181,6 +181,18 @@
   .foot .copyright{margin-top:22px}
 
   /* ---- Initiative 004: Orphan Sponsorship ---- */
+  .sp-hero{display:grid;gap:32px;align-items:center}
+  @media(min-width:960px){.sp-hero{grid-template-columns:1.05fr 1fr;gap:56px}}
+  .sp-hero .h1{margin-bottom:16px;font-size:clamp(2.6rem,5.2vw,4.4rem);line-height:1.02}
+  .sp-hero .eyebrow{margin-bottom:14px}
+  @media(min-width:960px){.sp-hero-sec{padding-top:56px;padding-bottom:56px}}
+  .sp-hero .lede{margin-bottom:22px}
+  .sp-strip{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-family:var(--mono);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 26px}
+  .sp-strip b{font-family:var(--display);font-weight:400;font-size:1.7rem;letter-spacing:.04em;color:var(--fg);margin-right:-6px}
+  .sp-strip i{width:4px;height:4px;border-radius:50%;background:var(--red);display:block}
+  .kid-cta{height:46px;margin-top:auto;position:relative}
+  .kid-cta dbox-widget{display:block;height:46px;max-height:46px}
+  .kids{align-items:stretch}
   .sp-hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
   .btn.ghost{background:transparent;color:var(--fg);border-color:var(--fg)}
   .sp-price{display:grid;gap:14px;grid-template-columns:1fr;margin-top:8px;max-width:760px}

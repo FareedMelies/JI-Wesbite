@@ -54,6 +54,14 @@
     var n = 0, iv = setInterval(function(){ if (tryHide() || ++n > 60) { clearInterval(iv); if (n > 60) hideGl(); } }, 500);
   }
 
+  document.addEventListener("click", function(e){
+    var a = e.target.closest && e.target.closest("[data-scroll]");
+    if (!a) return;
+    e.preventDefault();
+    var t = document.getElementById(a.getAttribute("data-scroll"));
+    if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
   var btn = document.getElementById("menuBtn"), menu = document.getElementById("menu");
   function setMenu(open){
     menu.hidden = !open;
