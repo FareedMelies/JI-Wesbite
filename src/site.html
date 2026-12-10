@@ -295,9 +295,13 @@
 .facts4 li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:1.05rem}
 .facts4 b{font-family:var(--mono);font-weight:500;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);min-width:8.5rem;padding-top:.3rem}
 .tbd{color:var(--muted);font-style:italic}
-.pf-form{margin-top:8px}
-.pf-form dbox-widget{display:block;max-width:480px;margin-top:18px}
-.pf-form .pf-lead{margin:0;font-size:1.02rem;line-height:1.55;max-width:46ch}
+.pf-form{margin-top:12px;background:#0A0A0A;color:#F5F0E8;padding:30px clamp(18px,4vw,36px) 28px;position:relative;scroll-margin-top:90px}
+.pf-form::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:var(--red)}
+.pf-form .eyebrow{color:#F5F0E8}
+.pf-form .eyebrow::after{background:var(--red)}
+.pf-form dbox-widget{display:block;max-width:440px;margin:22px auto 0}
+.pf-form .pf-lead{margin:0;font-size:1.05rem;line-height:1.55;max-width:46ch;color:#E6E0D6}
+.pf-form .pf-note{color:#A19D95;text-align:center;font-size:.8rem;margin-top:20px}
 .more.four{grid-template-columns:1fr}
 @media(min-width:700px){.more.four{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1000px){.more.four{grid-template-columns:repeat(4,1fr)}}
@@ -609,7 +613,7 @@
           <h2 class="h2">Give any <em>amount.</em></h2>
           <p class="copy">Not ready to sponsor one child? Your gift to the fund helps care for every child in the program.</p>
         </div>
-        <div class="fund-form"><script type="module" src="https://donorbox.org/widgets.js" async></script><dbox-widget campaign="orphan-sponsorship-986801-2-2-2" type="donation_form" enable-auto-scroll="true"></dbox-widget></div>
+        <div class="fund-form"><script type="module" src="https://donorbox.org/widgets.js" async></script><dbox-widget campaign="orphan-sponsorship-986801-2-2-2" type="donation_form" enable-auto-scroll="false"></dbox-widget></div>
       </div>
 
     </div>
@@ -710,7 +714,7 @@
             <p class="eyebrow" style="margin-bottom:6px">Sponsor Hoorain</p>
             <p class="pf-lead">Your sponsorship covers her meals, education, home and everyday needs, and you hear how she is doing.</p>
             <script type="module" src="https://donorbox.org/widgets.js" async></script>
-            <dbox-widget campaign="orphan-sponsorship-986801-2-2" type="donation_form" enable-auto-scroll="true"></dbox-widget>
+            <dbox-widget campaign="orphan-sponsorship-986801-2-2" type="donation_form" enable-auto-scroll="false"></dbox-widget>
             <p class="pf-note">Jasmine Initiative Inc is a 501(c)(3) public charity (EIN 41-4656473). Receipts and your donor portal come from Donorbox.</p>
           </div>
         </div>
@@ -759,7 +763,7 @@
             <p class="eyebrow" style="margin-bottom:6px">Sponsor Shabbir</p>
             <p class="pf-lead">Your sponsorship covers his meals, education, home and everyday needs, and you hear how he is doing.</p>
             <script type="module" src="https://donorbox.org/widgets.js" async></script>
-            <dbox-widget campaign="orphan-sponsorship-986801-2" type="donation_form" enable-auto-scroll="true"></dbox-widget>
+            <dbox-widget campaign="orphan-sponsorship-986801-2" type="donation_form" enable-auto-scroll="false"></dbox-widget>
             <p class="pf-note">Jasmine Initiative Inc is a 501(c)(3) public charity (EIN 41-4656473). Receipts and your donor portal come from Donorbox.</p>
           </div>
         </div>
