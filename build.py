@@ -46,6 +46,10 @@ PAGES = [
    "Initiative 002: a school for children in a village in Pakistan, many of whom are orphans.", True),
   ("initiative-three", "initiative-003", "Initiative 003 | Jasmine Initiative",
    "Initiative 003 is in its final stages before we begin. More soon.", True),
+  ("initiative-four", "initiative-004", "Initiative 004: Orphan Sponsorship | Jasmine Initiative",
+   "Sponsor a child in Pakistan for $49 a month and hear how they are doing.", False),
+  ("initiative-four-hoorain", "initiative-004/hoorain", "Hoorain | Jasmine Initiative",
+   "Meet Hoorain, age 9, and sponsor her care for $49 a month.", False),
   ("about", "about", "About | Jasmine Initiative",
    "Jasmine Initiative funds humanitarian projects and shows every step on camera, from the first dollar to the finished work.", False),
   ("donate", "donate", "Donate | Jasmine Initiative",
@@ -53,8 +57,9 @@ PAGES = [
   ("contact", "contact", "Contact | Jasmine Initiative",
    "Questions, press, partnerships, or a note about a gift. Contact Jasmine Initiative.", False),
 ]
+HIDDEN = ("initiative-four", "initiative-four-hoorain")  # live by link only: no nav, no home card, noindex, not in sitemap
 HREF = {"home": "", "initiative-one": "initiative-001/", "initiative-two": "initiative-002/",
-        "initiative-three": "initiative-003/", "about": "about/", "donate": "donate/", "contact": "contact/"}
+        "initiative-three": "initiative-003/", "initiative-four": "initiative-004/", "initiative-four-hoorain": "initiative-004/hoorain/", "about": "about/", "donate": "donate/", "contact": "contact/"}
 FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%230A0A0A'/%3E"
            "%3Cg fill='%23E02020'%3E%3Cellipse cx='20' cy='10' rx='4' ry='8'/%3E%3Cellipse cx='20' cy='10' rx='4' ry='8' transform='rotate(45 20 20)'/%3E"
            "%3Cellipse cx='20' cy='10' rx='4' ry='8' transform='rotate(90 20 20)'/%3E%3Cellipse cx='20' cy='10' rx='4' ry='8' transform='rotate(135 20 20)'/%3E"
@@ -67,7 +72,7 @@ def fix_links(html, prefix, current=None, absolute=False):
         key = m.group(1)
         base = "/" if absolute else (prefix or "./")
         return 'href="%s"' % (base + HREF[key] if absolute else (prefix + HREF[key] or "./"))
-    html = re.sub(r'href="#(home|initiative-one|initiative-two|initiative-three|about|donate|contact)"', sub, html)
+    html = re.sub(r'href="#(home|initiative-one|initiative-two|initiative-three|initiative-four|initiative-four-hoorain|about|donate|contact)"', sub, html)
     if current:
         target = ("/" if absolute else (prefix or "./")) if current == "home" else None
         want = (prefix + HREF[current]) or "./"
@@ -102,15 +107,17 @@ write("assets/site.css", css)
 write("assets/site.js", script)
 
 for key, folder, title, desc, dark in PAGES:
-    prefix = "../" if folder else ""
+    prefix = "../" * (folder.count("/") + 1) if folder else ""
     main = between('<main id="view-%s" data-view="%s"' % (key, key), "</main>")
     main = main[main.index(">") + 1:]  # drop rest of opening-tag attrs (hidden)
     main = '<main id="main">' + main + "</main>"
-    main = main.replace('src="img/', 'src="%simg/' % prefix)
+    main = main.replace('src="img/', 'src="%simg/' % prefix).replace('poster="img/', 'poster="%simg/' % prefix).replace('src="video/', 'src="%svideo/' % prefix)
     body = (sprite + '<a class="skip" href="#main">Skip to content</a>\n' + header + "\n" + main + "\n" + footer +
             '<script src="%sassets/site.js?v=%s"></script>\n' % (prefix, VER))
     body = fix_links(body, prefix, current=key)
     hd = head(title, desc, prefix, folder)
+    if key in HIDDEN:
+        hd = hd.replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"')
     if key == "donate":
         hd = hd.replace('</head>', '<link rel="preconnect" href="https://donorbox.org" crossorigin>\n<link rel="dns-prefetch" href="https://donorbox.org">\n</head>')
     page = hd + '<body%s>\n%s</body>\n</html>\n' % (' class="dark"' if dark else "", body)
@@ -129,7 +136,7 @@ write("404.html", h + "<body>\n" + body + "</body>\n</html>\n")
 
 write("robots.txt", "User-agent: *\nAllow: /\n" + ("Sitemap: %s/sitemap.xml\n" % SITE if SITE else ""))
 if SITE:
-    urls = "".join("  <url><loc>%s/%s</loc></url>\n" % (SITE, f) for _, f, *_ in PAGES for f in [f + "/" if f else ""])
+    urls = "".join("  <url><loc>%s/%s</loc></url>\n" % (SITE, f) for k, f, *_ in PAGES if k not in HIDDEN for f in [f + "/" if f else ""])
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
 write(".nojekyll", "")
 print("built", len(PAGES) + 1, "pages")

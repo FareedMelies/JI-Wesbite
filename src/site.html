@@ -185,6 +185,113 @@
   @media(min-width:760px){.shots{grid-template-columns:repeat(4,1fr)}}
   .foot .dedication{font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,3.4vw,1.4rem);line-height:1.4;letter-spacing:0;text-transform:none;color:var(--paper);max-width:42ch;margin:40px 0 0;padding-top:28px;border-top:1px solid #262626;text-wrap:balance}
   .foot .copyright{margin-top:22px}
+
+  /* ---- Initiative 004: Orphan Sponsorship ---- */
+  .sp-hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .btn.ghost{background:transparent;color:var(--fg);border-color:var(--fg)}
+  .sp-price{display:grid;gap:14px;grid-template-columns:1fr;margin-top:8px;max-width:760px}
+  @media(min-width:640px){.sp-price{grid-template-columns:repeat(2,1fr)}}
+  .sp-box{border:1px solid var(--line);background:var(--card);padding:26px 24px}
+  .sp-box .big{font-family:var(--display);font-size:3rem;line-height:1;letter-spacing:.03em;margin:0 0 6px}
+  .sp-box .big small{font-size:1.2rem;color:var(--muted);letter-spacing:.08em}
+  .sp-box p{margin:0;font-size:.97rem;color:var(--muted)}
+  .sp-box .mono{color:var(--red);margin:0 0 12px}
+  .sp-box p.big{color:var(--fg)}
+  .sp-vet{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin-top:30px}
+  @media(min-width:900px){.sp-vet{grid-template-columns:repeat(4,1fr)}}
+  .ph{position:relative;aspect-ratio:4/5;background:#E9E3D8;display:flex;align-items:flex-end;overflow:hidden}
+  .ph svg{position:absolute;left:50%;top:42%;width:46%;transform:translate(-50%,-50%);color:#D5CEC1}
+  .ph span{position:relative;font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:12px;line-height:1.4;background:linear-gradient(0deg,rgba(245,240,232,.95),rgba(245,240,232,0));width:100%}
+  .sp-steps.four{grid-template-columns:1fr}
+  @media(min-width:640px){.sp-steps.four{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1100px){.sp-steps.four{grid-template-columns:repeat(4,1fr)}}
+  .sp-steps{display:grid;gap:14px;grid-template-columns:1fr}
+  @media(min-width:760px){.sp-steps{grid-template-columns:repeat(3,1fr)}}
+  .petals-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 24px;margin-bottom:26px}
+  .petals-count{font-family:var(--mono);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0}
+  .petals-count b{color:var(--red);font-weight:500}
+  .kids{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+  @media(min-width:760px){.kids{grid-template-columns:repeat(3,1fr)}}
+  @media(min-width:1100px){.kids{grid-template-columns:repeat(5,1fr)}}
+  .kid{position:relative;border:1px solid var(--line);background:var(--card);display:flex;flex-direction:column}
+  .kid.is-sp{border-color:var(--red)}
+  .kid-ph{position:relative;aspect-ratio:4/5;background:#E9E3D8;display:flex;align-items:flex-end;overflow:hidden}
+  .vid{position:relative;aspect-ratio:16/9;background:#1A1A1A;color:#3a3a3a;display:grid;place-items:center;overflow:hidden}
+  .vid svg{position:absolute;width:20%;left:50%;top:40%;transform:translate(-50%,-50%);color:#2c2c2c}
+  .vid .play{position:relative;width:72px;height:72px;border-radius:50%;background:var(--red);display:block}
+  .vid .play::after{content:"";position:absolute;left:29px;top:22px;border-left:20px solid var(--paper);border-top:14px solid transparent;border-bottom:14px solid transparent}
+  .vid .mono{position:absolute;bottom:16px;left:20px;color:#A19D95;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}
+  .covers{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:0 40px;grid-template-columns:1fr;max-width:900px}
+  @media(min-width:760px){.covers{grid-template-columns:1fr 1fr}}
+  .covers li{display:flex;gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line);font-size:1.05rem}
+  .covers .mono{color:var(--red);font-size:.72rem;letter-spacing:.14em;flex:none}
+  .rib .ic{width:1em;height:1em;margin:-2px 7px 0 0;vertical-align:middle}
+  .covers{max-width:1000px}
+  .covers li{align-items:flex-start;gap:16px;padding:18px 0}
+  .covers li strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.3rem;line-height:1.2;margin-bottom:3px}
+  .covers li span{color:var(--muted);font-size:.98rem;line-height:1.5}
+  .covers li span strong{color:var(--fg)}
+  .ck{flex:none;width:28px;height:28px;border-radius:50%;background:var(--red);position:relative;margin-top:2px}
+  .ck::after{content:"";position:absolute;left:10px;top:6px;width:6px;height:12px;border:solid var(--paper);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+  .sp-vet{grid-template-columns:1fr}
+  @media(min-width:760px){.sp-vet{grid-template-columns:repeat(3,1fr)}}
+  .sp-vet .ph{aspect-ratio:4/3}
+  .kid-b h3 .nf{display:inline-block;width:.6em;height:.6em;margin-left:.45em;color:var(--red)}
+  .kid-ph{flex:none}
+  .kid-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .kid-ph svg{position:absolute;left:50%;top:42%;width:46%;transform:translate(-50%,-50%);color:#D5CEC1}
+  .kid-ph span{position:relative;font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:10px 12px;width:100%}
+  .rib{position:absolute;z-index:2;top:12px;left:0;background:var(--red);color:var(--paper);font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px 6px 10px}
+  .kid-b{padding:16px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .kid-b h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;line-height:1.1;margin:0}
+  .kid-b .mono{margin:0;color:var(--muted);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase}
+  .kid-btn{margin-top:auto;min-height:46px;padding:0 14px;font-size:.7rem;letter-spacing:.08em;width:100%}
+  .kid-state{margin-top:auto;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);padding-top:12px}
+  .fund-box{margin-top:30px;border:1px solid var(--line);background:var(--card);padding:26px 24px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
+  .fund-box p{margin:0;max-width:46ch}
+  .faq details{border-bottom:1px solid var(--line);padding:18px 0}
+  .faq summary{cursor:pointer;font-family:var(--serif);font-size:1.25rem;list-style:none}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";float:right;color:var(--red);font-family:var(--mono)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq p{margin:12px 0 0;max-width:62ch}
+  .tbc{color:var(--red);font-family:var(--mono);font-size:.72rem;letter-spacing:.08em}
+  /* ---- Child profile ---- */
+.pf-back{display:inline-block;margin:0 0 28px;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
+.pf-back:hover{color:var(--red)}
+.pf{display:grid;gap:36px;grid-template-columns:1fr;align-items:start}
+@media(min-width:900px){.pf{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px}.pf-media{position:sticky;top:96px}}
+.pf-media video{display:block;width:100%;max-width:420px;aspect-ratio:9/16;object-fit:cover;background:#111}
+.pf-media .cap{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:12px 0 0}
+.pf-tag{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 14px}
+.pf-tag i{width:8px;height:8px;border-radius:50%;background:var(--red);display:inline-block}
+.pf h1{font-family:var(--display);font-weight:400;font-size:clamp(3.4rem,10vw,6rem);line-height:.95;letter-spacing:.02em;margin:0 0 6px}
+.pf .age{font-family:var(--mono);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 30px}
+.pf h2{font-family:var(--serif);font-weight:400;font-size:1.7rem;margin:0 0 6px}
+.facts4{list-style:none;margin:0 0 34px;padding:0}
+.facts4 li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:1.05rem}
+.facts4 b{font-family:var(--mono);font-weight:500;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);min-width:8.5rem;padding-top:.3rem}
+.tbd{color:var(--muted);font-style:italic}
+.pf-form{border:1px solid var(--line);background:var(--card);padding:26px 24px;margin-top:8px}
+.pf-form .pick{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 18px}
+.pf-form .opt{border:1px solid var(--line);padding:14px 16px;background:var(--bg)}
+.pf-form .opt.on{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+.pf-form .opt .mono{display:block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.pf-form .opt strong{font-family:var(--display);font-weight:400;font-size:2rem;letter-spacing:.03em}
+.pf-form .opt em{display:block;font-style:normal;font-size:.82rem;color:var(--muted)}
+.pf-embed{border:1px dashed var(--line);padding:26px;font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;color:var(--muted);line-height:1.7;text-align:center}
+.pf-note{font-size:.88rem;color:var(--muted);margin:14px 0 0}
+.stick{display:none}
+.pf-pad{padding-bottom:40px}
+@media(max-width:899px){.pf-pad{padding-bottom:110px}}
+@media(max-width:899px){.stick{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--bg);border-top:1px solid var(--line);padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px))}.stick .btn{width:100%}}
+.more{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:700px){.more{grid-template-columns:repeat(2,1fr)}}
+.more a{display:flex;gap:16px;align-items:center;text-decoration:none;border:1px solid var(--line);background:var(--card);padding:14px;color:var(--fg)}
+.more img{width:84px;height:105px;object-fit:cover;flex:none}
+.more h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;margin:0}
+.more p{margin:4px 0 0;font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -439,6 +546,189 @@
   </section>
 </main>
 
+<!-- INITIATIVE 004 -->
+<main id="view-initiative-four" data-view="initiative-four" hidden>
+  <section class="sec" style="border-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Initiative 004 &middot; Orphan Sponsorship</p>
+      <h1 class="h1">Sponsor a child. Watch them <em>grow.</em></h1>
+      <p class="lede">For less than a cup of coffee a day, you can sponsor a child in Pakistan. Your $49 a month covers their food, education, housing and everyday needs, and you hear how they are doing.</p>
+      <div class="sp-hero-cta">
+        <a class="btn" href="./" data-scroll="meet">Meet the children &darr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="vid" role="img" aria-label="Video placeholder: the Orphan Sponsorship program"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4" ry="8"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(135 20 20)"/></g></svg><span class="play"></span><span class="mono">Program video goes here</span></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <p class="eyebrow">The cost</p>
+      <h2 class="h2">$49 a month. Less than a <em>coffee</em> a day.</h2>
+      <div class="sp-price">
+        <div class="sp-box"><p class="mono">Monthly</p><p class="big">$49<small>/mo</small></p><p>That is $1.61 a day.</p></div>
+        <div class="sp-box"><p class="mono">Full year</p><p class="big">$588<small>/yr</small></p><p>Twelve months of care in one gift.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <p class="eyebrow">What your sponsorship covers</p>
+      <h2 class="h2">Everything a child <em>needs.</em></h2>
+      <p class="copy">Your $49 a month takes care of all of it, so a child can focus on being a kid.</p>
+      <ul class="covers">
+        <li><i class="ck" aria-hidden="true"></i><span><strong>Three meals a day</strong>Hearty, home-cooked food, every single day</span></li>
+        <li><i class="ck" aria-hidden="true"></i><span><strong>Clothes and shoes</strong>Warm and well-fitting through every season</span></li>
+        <li><i class="ck" aria-hidden="true"></i><span><strong>A safe, cozy home</strong>Shelter, utilities and a warm bed of their own</span></li>
+        <li><i class="ck" aria-hidden="true"></i><span><strong>Education</strong>Schooling, books, supplies and uniform</span></li>
+        <li><i class="ck" aria-hidden="true"></i><span><strong>Health care</strong>A doctor and medicine whenever they need one</span></li>
+        <li><i class="ck" aria-hidden="true"></i><span><strong>Everyday essentials</strong>Soap, toothbrushes and personal items</span></li>
+        <li><i class="ck" aria-hidden="true"></i><span><strong>Caring adults</strong>People who look after them day and night</span></li>
+        <li><i class="ck" aria-hidden="true"></i><span><strong>Moments of joy</strong>Eid, gifts and activities</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <p class="eyebrow">The home</p>
+      <h2 class="h2">A place full of <em>care.</em></h2>
+      <p class="copy">The children live together in a home run by people who are kind, dedicated and deeply committed to them. I have met them in person, I have a direct line to them, and I am proud to stand beside them.</p>
+      <div class="sp-vet">
+        <figure class="shot" style="margin:0"><div class="ph"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4" ry="8"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(135 20 20)"/></g></svg><span>Photo needed<br>With the children</span></div></figure>
+        <figure class="shot" style="margin:0"><div class="ph"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4" ry="8"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(135 20 20)"/></g></svg><span>Photo needed<br>The home</span></div></figure>
+        <figure class="shot" style="margin:0"><div class="ph"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4" ry="8"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4" ry="8" transform="rotate(135 20 20)"/></g></svg><span>Photo needed<br>Where the children sleep</span></div></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="meet">
+    <div class="wrap">
+      <p class="eyebrow">Jasmine&rsquo;s Petals</p>
+      <div class="petals-head">
+        <h2 class="h2" style="margin:0">Meet the <em>children.</em></h2>
+        <p class="petals-count"><b>3 of 5</b> sponsored!</p>
+      </div>
+      <div class="kids">
+          <article class="kid"><div class="kid-ph"><img src="img/kid-c01-shabbir.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Shabbir"></div><div class="kid-b"><h3>Shabbir</h3><p class="mono">Age 11</p><script type="module" src="https://donorbox.org/widgets.js" async></script><dbox-widget campaign="orphan-sponsorship-986801-2" type="popup" button-label="Sponsor Shabbir" button-type="regular" button-color="#e02020" button-size="medium" regular-position="left" show-icon=""></dbox-widget></div></article>
+          <article class="kid"><div class="kid-ph"><img src="img/kid-c05-hoorain.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Hoorain"></div><div class="kid-b"><h3>Hoorain</h3><p class="mono">Age 9</p><a class="btn kid-btn" href="#initiative-four-hoorain" data-nav>Sponsor Hoorain &rarr;</a></div></article>
+          <article class="kid is-sp"><span class="rib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 2.7 4.5 6.4 4.5c2 0 3.7 1 5.6 3 1.9-2 3.6-3 5.6-3 3.700 0 5.500 3.800 4 7.300C19.500 16.400 12 21 12 21z"/></svg>Sponsored!</span><div class="kid-ph"><img src="img/kid-c02-abubakar.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Abu Bakar"></div><div class="kid-b"><h3>Abu Bakar<svg class="nf" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(0 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(135 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(180 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(225 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(270 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(315 20 20)"/></g><circle cx="20" cy="20" r="5.5" fill="#FBF8F2"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg></h3><p class="mono">Age 12</p></div></article>
+          <article class="kid is-sp"><span class="rib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 2.7 4.5 6.4 4.5c2 0 3.7 1 5.6 3 1.9-2 3.6-3 5.6-3 3.700 0 5.500 3.800 4 7.300C19.500 16.400 12 21 12 21z"/></svg>Sponsored!</span><div class="kid-ph"><img src="img/kid-c03-safa.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Safa"></div><div class="kid-b"><h3>Safa<svg class="nf" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(0 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(135 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(180 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(225 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(270 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(315 20 20)"/></g><circle cx="20" cy="20" r="5.5" fill="#FBF8F2"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg></h3><p class="mono">Age 7</p></div></article>
+          <article class="kid is-sp"><span class="rib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 2.7 4.5 6.4 4.5c2 0 3.7 1 5.6 3 1.9-2 3.6-3 5.6-3 3.700 0 5.500 3.800 4 7.300C19.500 16.400 12 21 12 21z"/></svg>Sponsored!</span><div class="kid-ph"><img src="img/kid-c04-marwa.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Marwa"></div><div class="kid-b"><h3>Marwa<svg class="nf" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(0 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(135 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(180 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(225 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(270 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(315 20 20)"/></g><circle cx="20" cy="20" r="5.5" fill="#FBF8F2"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg></h3><p class="mono">Age 10</p></div></article>
+      </div>
+      <div class="fund-box" id="fund">
+        <p><strong>Want to give a different amount?</strong> Your gift to the fund helps care for every child in the program.</p>
+        <a class="btn ghost" href="#donate" data-nav>Give to the fund &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <p class="eyebrow">What you receive</p>
+      <h2 class="h2">You stay <em>connected.</em></h2>
+      <div class="sp-steps four">
+        <div class="sp-box"><p class="mono">Within 30 days</p><p class="big" style="font-size:2rem">Your child&rsquo;s profile</p><p>A photo and a short introduction to the child you sponsor.</p></div>
+        <div class="sp-box"><p class="mono">Every quarter</p><p class="big" style="font-size:2rem">Photos and a note</p><p>An update on how your child and the other children are doing.</p></div>
+        <div class="sp-box"><p class="mono">Every year</p><p class="big" style="font-size:2rem">A report card</p><p>Your child&rsquo;s school report card, shared with you.</p></div>
+        <div class="sp-box"><p class="mono">Every January</p><p class="big" style="font-size:2rem">Your giving summary</p><p>A yearly total for your tax records, on top of the receipt for each gift.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2 class="h2">Three steps.</h2>
+      <div class="sp-steps">
+        <div class="sp-box"><p class="mono">01</p><p class="big" style="font-size:2rem">Meet your child</p><p>Pick a child who is waiting for a sponsor.</p></div>
+        <div class="sp-box"><p class="mono">02</p><p class="big" style="font-size:2rem">Give monthly or yearly</p><p>$49 a month, or $588 for the full year.</p></div>
+        <div class="sp-box"><p class="mono">03</p><p class="big" style="font-size:2rem">Hear how they grow</p><p>Your welcome email arrives right away, then the updates above.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap faq">
+      <p class="eyebrow">Questions</p>
+      <h2 class="h2">Good to <em>know.</em></h2>
+      <details><summary>Is my gift tax-deductible?</summary><p>Jasmine Initiative Inc is a 501(c)(3) public charity (EIN 41-4656473). Gifts are tax-deductible to the extent allowed by law.</p></details>
+      <details><summary>What if I need to stop sponsoring?</summary><p>You are in control. After your first gift, Donorbox emails you a login to your donor portal, where you can pause, change or cancel your sponsorship whenever you need to. We ask for a year because each child&rsquo;s care is planned a year at a time. If you stop, your child stays cared for while we find a new sponsor.</p></details>
+      <details><summary>Does my sponsorship go to my child?</summary><p>Yes. Your sponsorship goes directly to your child&rsquo;s care.</p></details>
+      <details><summary>Can I give a different amount?</summary><p>Yes. Give any amount to the fund, and it helps care for every child in the program.</p></details>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <h2 class="h2">Sponsor today, and help write a child&rsquo;s next <em>chapter.</em></h2>
+      <div class="cta"><a class="btn" href="./" data-scroll="meet">Meet your child &rarr;</a></div>
+    </div>
+  </section>
+</main>
+
+<!-- INITIATIVE 004: HOORAIN -->
+<main id="view-initiative-four-hoorain" data-view="initiative-four-hoorain" hidden>
+  <section class="sec" style="border-top:0">
+    <div class="wrap">
+      <a class="pf-back" href="#initiative-four" data-nav>&larr; All children</a>
+      <div class="pf">
+        <div class="pf-media">
+          <video controls playsinline preload="none" poster="img/kid-c05-hoorain.jpg"><source src="video/hoorain.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="video/hoorain.en.vtt" default></video>
+          <p class="cap">Hoorain says hello</p>
+        </div>
+        <div>
+          <p class="pf-tag"><i></i>Waiting for a sponsor</p>
+          <h1>Hoorain</h1>
+          <p class="age">Age 9</p>
+          <h2>A little about Hoorain</h2>
+          <ul class="facts4">
+            <li><b>Favorite subject</b><span>English</span></li>
+            <li><b>Loves to play with</b><span>Her dolls</span></li>
+                      </ul>
+          <div class="pf-form" id="sponsor">
+            <p class="eyebrow" style="margin-bottom:6px">Sponsor Hoorain</p>
+            <p style="margin:0;font-size:1rem">Your sponsorship covers her meals, education, home and everyday needs, and you hear how she is doing.</p>
+            <div class="pick">
+              <div class="opt on"><span class="mono">Monthly</span><strong>$49</strong><em>$1.61 a day</em></div>
+              <div class="opt"><span class="mono">Full year</span><strong>$588</strong><em>Cover Hoorain for a full year</em></div>
+            </div>
+            <script type="module" src="https://donorbox.org/widgets.js" async></script>
+            <dbox-widget campaign="orphan-sponsorship-986801-2-2" type="donation_form" enable-auto-scroll="true"></dbox-widget>
+            <p class="pf-note">Jasmine Initiative Inc is a 501(c)(3) public charity (EIN 41-4656473). Receipts and your donor portal come from Donorbox.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap">
+      <p class="eyebrow">What you receive</p>
+      <h2 class="h2">You stay <em>connected.</em></h2>
+      <ul class="covers">
+        <li><i class="ck" aria-hidden="true"></i><span><strong>Her profile, within 30 days</strong>A photo and a short introduction</span></li>
+        <li><i class="ck" aria-hidden="true"></i><span><strong>Photos and a note every quarter</strong>How Hoorain and the other children are doing</span></li>
+        <li><i class="ck" aria-hidden="true"></i><span><strong>Her report card every year</strong>Shared with you</span></li>
+        <li><i class="ck" aria-hidden="true"></i><span><strong>Your giving summary each January</strong>For your tax records</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="sec pf-pad">
+    <div class="wrap">
+      <p class="eyebrow">Jasmine&rsquo;s Petals</p>
+      <h2 class="h2">Another child is <em>waiting.</em></h2>
+      <div class="more">
+        <a href="#"><img src="img/kid-c01-shabbir.jpg" alt="Portrait of Shabbir"><span><h3>Shabbir</h3><p>Sponsor Shabbir &rarr;</p></span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
 <!-- INITIATIVE 003 -->
 <main id="view-initiative-three" data-view="initiative-three" hidden>
   <section class="sec" style="border-top:0">
@@ -644,7 +934,7 @@
     var n = 0, iv = setInterval(function(){ if (tryHide() || ++n > 60) { clearInterval(iv); if (n > 60) hideGl(); } }, 500);
   }
 
-  var VIEWS = ["home","initiative-one","initiative-two","initiative-three","about","donate","contact"];
+  var VIEWS = ["home","initiative-one","initiative-two","initiative-three","initiative-four","initiative-four-hoorain","about","donate","contact"];
   var DARK = ["initiative-one","initiative-two","initiative-three"];
   var btn = document.getElementById("menuBtn"), menu = document.getElementById("menu");
 
@@ -657,6 +947,14 @@
   btn.addEventListener("click", function(){ setMenu(menu.hidden); });
   document.querySelectorAll("a[data-nav]").forEach(function(a){ a.addEventListener("click", function(){ setMenu(false); }); });
   document.addEventListener("keydown", function(e){ if (e.key === "Escape") setMenu(false); });
+
+  document.addEventListener("click", function(e){
+    var a = e.target.closest && e.target.closest("[data-scroll]");
+    if (!a) return;
+    e.preventDefault();
+    var t = document.getElementById(a.getAttribute("data-scroll"));
+    if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
 
   function route(){
     var h = location.hash.replace("#","");
