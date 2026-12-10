@@ -267,6 +267,9 @@
   .kid-b .mono{margin:0;color:var(--muted);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase}
   .kid-btn{margin-top:auto;min-height:46px;padding:0 14px;font-size:.7rem;letter-spacing:.08em;width:100%}
   .kid-state{margin-top:auto;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);padding-top:12px}
+  .fund-sec{margin-top:48px;padding-top:44px;border-top:1px solid var(--line);display:grid;gap:28px;align-items:start;scroll-margin-top:90px}
+  @media(min-width:900px){.fund-sec{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}}
+  .fund-form dbox-widget{display:block;max-width:480px}
   .fund-box{margin-top:30px;border:1px solid var(--line);background:var(--card);padding:26px 24px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
   .fund-box p{margin:0;max-width:46ch}
   .faq details{border-bottom:1px solid var(--line);padding:18px 0}
@@ -292,7 +295,14 @@
 .facts4 li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:1.05rem}
 .facts4 b{font-family:var(--mono);font-weight:500;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);min-width:8.5rem;padding-top:.3rem}
 .tbd{color:var(--muted);font-style:italic}
-.pf-form{border:1px solid var(--line);background:var(--card);padding:26px 24px;margin-top:8px}
+.pf-form{margin-top:8px}
+.pf-form dbox-widget{display:block;max-width:480px;margin-top:18px}
+.pf-form .pf-lead{margin:0;font-size:1.02rem;line-height:1.55;max-width:46ch}
+.more.four{grid-template-columns:1fr}
+@media(min-width:700px){.more.four{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.more.four{grid-template-columns:repeat(4,1fr)}}
+.more div.sp{display:flex;gap:16px;align-items:center;border:1px solid var(--red);background:var(--card);padding:14px}
+.more div.sp p{color:var(--red)}
 .pf-form .pick{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 18px}
 .pf-form .opt{border:1px solid var(--line);padding:14px 16px;background:var(--bg)}
 .pf-form .opt.on{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
@@ -577,7 +587,7 @@
         <p class="sp-pointer">Two children are waiting for a sponsor. Choose one.</p>
       </div>
       <div class="sp-pick" id="meet">
-        <article class="kid"><div class="kid-ph"><img src="img/kid-c01-shabbir.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Shabbir"></div><div class="kid-b"><h3>Shabbir</h3><p class="mono">Age 11</p><a class="btn kid-btn custom-dbox-popup" href="https://donorbox.org/orphan-sponsorship-986801-2">Sponsor Shabbir &rarr;</a><script>window.DonorBox={widgetLinkClassName:"custom-dbox-popup"};</script><script defer src="https://donorbox.org/install-popup-button.js"></script></div></article>
+        <article class="kid"><div class="kid-ph"><img src="img/kid-c01-shabbir.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Shabbir"></div><div class="kid-b"><h3>Shabbir</h3><p class="mono">Age 11</p><a class="btn kid-btn" href="https://donorbox.org/orphan-sponsorship-986801-2" target="_blank" rel="noopener">Sponsor Shabbir &rarr;</a></div></article>
         <article class="kid"><div class="kid-ph"><img src="img/kid-c05-hoorain.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Hoorain"></div><div class="kid-b"><h3>Hoorain</h3><p class="mono">Age 9</p><a class="btn kid-btn" href="#initiative-four-hoorain" data-nav>Sponsor Hoorain &rarr;</a></div></article>
       </div>
     </div>
@@ -593,9 +603,13 @@
         <article class="kid is-sp"><span class="rib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 2.7 4.5 6.4 4.5c2 0 3.7 1 5.6 3 1.9-2 3.6-3 5.6-3 3.700 0 5.500 3.800 4 7.300C19.500 16.400 12 21 12 21z"/></svg>Sponsored!</span><div class="kid-ph"><img src="img/kid-c03-safa.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Safa"></div><div class="kid-b"><h3>Safa<svg class="nf" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(0 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(135 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(180 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(225 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(270 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(315 20 20)"/></g><circle cx="20" cy="20" r="5.5" fill="#FBF8F2"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg></h3><p class="mono">Age 7</p></div></article>
         <article class="kid is-sp"><span class="rib"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 2.7 4.5 6.4 4.5c2 0 3.7 1 5.6 3 1.9-2 3.6-3 5.6-3 3.700 0 5.500 3.800 4 7.300C19.500 16.400 12 21 12 21z"/></svg>Sponsored!</span><div class="kid-ph"><img src="img/kid-c04-marwa.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Marwa"></div><div class="kid-b"><h3>Marwa<svg class="nf" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(0 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(45 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(90 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(135 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(180 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(225 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(270 20 20)"/><ellipse cx="20" cy="10" rx="4.4" ry="8.6" transform="rotate(315 20 20)"/></g><circle cx="20" cy="20" r="5.5" fill="#FBF8F2"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg></h3><p class="mono">Age 10</p></div></article>
       </div>
-      <div class="fund-box" id="fund">
-        <p><strong>Want to give a different amount?</strong> Your gift to the fund helps care for every child in the program.</p>
-        <a class="btn ghost" href="#donate" data-nav>Give to the fund &rarr;</a>
+      <div class="fund-sec" id="fund">
+        <div class="fund-copy">
+          <p class="eyebrow">The general fund</p>
+          <h2 class="h2">Give any <em>amount.</em></h2>
+          <p class="copy">Not ready to sponsor one child? Your gift to the fund helps care for every child in the program.</p>
+        </div>
+        <div class="fund-form"><script type="module" src="https://donorbox.org/widgets.js" async></script><dbox-widget campaign="orphan-sponsorship-986801-2-2-2" type="donation_form" enable-auto-scroll="true"></dbox-widget></div>
       </div>
 
     </div>
@@ -694,7 +708,7 @@
                       </ul>
           <div class="pf-form" id="sponsor">
             <p class="eyebrow" style="margin-bottom:6px">Sponsor Hoorain</p>
-            <p style="margin:0;font-size:1rem">Your sponsorship covers her meals, education, home and everyday needs, and you hear how she is doing. Choose monthly or yearly below.</p>
+            <p class="pf-lead">Your sponsorship covers her meals, education, home and everyday needs, and you hear how she is doing.</p>
             <script type="module" src="https://donorbox.org/widgets.js" async></script>
             <dbox-widget campaign="orphan-sponsorship-986801-2-2" type="donation_form" enable-auto-scroll="true"></dbox-widget>
             <p class="pf-note">Jasmine Initiative Inc is a 501(c)(3) public charity (EIN 41-4656473). Receipts and your donor portal come from Donorbox.</p>
@@ -717,11 +731,14 @@
   <section class="sec pf-pad">
     <div class="wrap">
       <p class="eyebrow">Jasmine&rsquo;s Petals</p>
-      <h2 class="h2">Another child is <em>waiting.</em></h2>
-      <div class="more">
+      <h2 class="h2">Meet the other <em>children.</em></h2>
+      <div class="more four">
         <a href="#initiative-four-shabbir" data-nav><img src="img/kid-c01-shabbir.jpg" alt="Portrait of Shabbir"><span><h3>Shabbir</h3><p>Sponsor Shabbir &rarr;</p></span></a>
+        <div class="sp"><img src="img/kid-c02-abubakar.jpg" alt="Portrait of Abu Bakar"><span><h3>Abu Bakar</h3><p>&hearts; Sponsored!</p></span></div>
+        <div class="sp"><img src="img/kid-c03-safa.jpg" alt="Portrait of Safa"><span><h3>Safa</h3><p>&hearts; Sponsored!</p></span></div>
+        <div class="sp"><img src="img/kid-c04-marwa.jpg" alt="Portrait of Marwa"><span><h3>Marwa</h3><p>&hearts; Sponsored!</p></span></div>
       </div>
-    </div>
+      </div>
   </section>
 </main>
 
@@ -740,7 +757,7 @@
           <p class="age">Age 11</p>
           <div class="pf-form" id="sponsor">
             <p class="eyebrow" style="margin-bottom:6px">Sponsor Shabbir</p>
-            <p style="margin:0;font-size:1rem">Your sponsorship covers his meals, education, home and everyday needs, and you hear how he is doing. Choose monthly or yearly below.</p>
+            <p class="pf-lead">Your sponsorship covers his meals, education, home and everyday needs, and you hear how he is doing.</p>
             <script type="module" src="https://donorbox.org/widgets.js" async></script>
             <dbox-widget campaign="orphan-sponsorship-986801-2" type="donation_form" enable-auto-scroll="true"></dbox-widget>
             <p class="pf-note">Jasmine Initiative Inc is a 501(c)(3) public charity (EIN 41-4656473). Receipts and your donor portal come from Donorbox.</p>
@@ -763,11 +780,14 @@
   <section class="sec pf-pad">
     <div class="wrap">
       <p class="eyebrow">Jasmine&rsquo;s Petals</p>
-      <h2 class="h2">Another child is <em>waiting.</em></h2>
-      <div class="more">
+      <h2 class="h2">Meet the other <em>children.</em></h2>
+      <div class="more four">
         <a href="#initiative-four-hoorain" data-nav><img src="img/kid-c05-hoorain.jpg" alt="Portrait of Hoorain"><span><h3>Hoorain</h3><p>Sponsor Hoorain &rarr;</p></span></a>
+        <div class="sp"><img src="img/kid-c02-abubakar.jpg" alt="Portrait of Abu Bakar"><span><h3>Abu Bakar</h3><p>&hearts; Sponsored!</p></span></div>
+        <div class="sp"><img src="img/kid-c03-safa.jpg" alt="Portrait of Safa"><span><h3>Safa</h3><p>&hearts; Sponsored!</p></span></div>
+        <div class="sp"><img src="img/kid-c04-marwa.jpg" alt="Portrait of Marwa"><span><h3>Marwa</h3><p>&hearts; Sponsored!</p></span></div>
       </div>
-    </div>
+      </div>
   </section>
 </main>
 

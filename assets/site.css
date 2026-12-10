@@ -261,6 +261,9 @@
   .kid-b .mono{margin:0;color:var(--muted);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase}
   .kid-btn{margin-top:auto;min-height:46px;padding:0 14px;font-size:.7rem;letter-spacing:.08em;width:100%}
   .kid-state{margin-top:auto;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);padding-top:12px}
+  .fund-sec{margin-top:48px;padding-top:44px;border-top:1px solid var(--line);display:grid;gap:28px;align-items:start;scroll-margin-top:90px}
+  @media(min-width:900px){.fund-sec{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}}
+  .fund-form dbox-widget{display:block;max-width:480px}
   .fund-box{margin-top:30px;border:1px solid var(--line);background:var(--card);padding:26px 24px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
   .fund-box p{margin:0;max-width:46ch}
   .faq details{border-bottom:1px solid var(--line);padding:18px 0}
@@ -286,7 +289,14 @@
 .facts4 li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:1.05rem}
 .facts4 b{font-family:var(--mono);font-weight:500;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);min-width:8.5rem;padding-top:.3rem}
 .tbd{color:var(--muted);font-style:italic}
-.pf-form{border:1px solid var(--line);background:var(--card);padding:26px 24px;margin-top:8px}
+.pf-form{margin-top:8px}
+.pf-form dbox-widget{display:block;max-width:480px;margin-top:18px}
+.pf-form .pf-lead{margin:0;font-size:1.02rem;line-height:1.55;max-width:46ch}
+.more.four{grid-template-columns:1fr}
+@media(min-width:700px){.more.four{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.more.four{grid-template-columns:repeat(4,1fr)}}
+.more div.sp{display:flex;gap:16px;align-items:center;border:1px solid var(--red);background:var(--card);padding:14px}
+.more div.sp p{color:var(--red)}
 .pf-form .pick{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 18px}
 .pf-form .opt{border:1px solid var(--line);padding:14px 16px;background:var(--bg)}
 .pf-form .opt.on{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
